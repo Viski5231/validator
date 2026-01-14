@@ -1,0 +1,21 @@
+{
+    "name": "viski5231/validator",
+    "description": "A simple validation library",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "viski5231",
+            "email": "artemagodin135@gmail.com "
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^7.4 | ^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Validators\\": "src/"
+        }
+    }
+}
